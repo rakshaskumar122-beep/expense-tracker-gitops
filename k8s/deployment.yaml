@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: expense-tracker
-          image: expense-tracker:v1
-          imagePullPolicy: Never
+          image: rakshaskumar/expense-tracker:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 80
